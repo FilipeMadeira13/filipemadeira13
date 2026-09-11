@@ -3,7 +3,7 @@
 <h2 align="center">Desenvolvedor Back-end Python</h2>
 
 <p align="center">
-  <strong>Python · Django · Flask · APIs REST · SQL · Autenticação OAuth2.0</strong>
+  <strong>Python · Django · Flask · FastAPI · APIs REST · SQL · Autenticação OAuth2.0</strong>
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 ## 🚀 Sobre mim
 
 - 🐍 Foco em desenvolvimento **Back-end com Python**
-- ⚡ Desenvolvimento de **APIs REST com Django e Flask**
+- ⚡ Desenvolvimento de **APIs REST com Django, Flask e FastAPI**
 - 🔐 Implementação de **autenticação de usuários, formulários e OAuth2.0**
 - 🗄️ Conhecimentos em **SQL, bancos de dados relacionais e persistência de dados**
 - 🧪 Interesse em **testes, qualidade de código e boas práticas de desenvolvimento**
@@ -28,6 +28,7 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![OAuth2](https://img.shields.io/badge/OAuth2.0-3423A6?style=for-the-badge&logo=auth0&logoColor=white)
 
 ### Banco de Dados
@@ -40,6 +41,12 @@
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## 📊 Conhecimentos complementares em Dados & IA
+
+Além do Back-end, tenho formação em análise de dados, estatística e machine learning, com experiência em Python para Data Science, Pandas, NumPy, Scikit-learn e visualização de dados (Plotly, Dash, Matplotlib).
 
 ---
 
