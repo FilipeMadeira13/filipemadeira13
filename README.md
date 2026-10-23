@@ -1,57 +1,90 @@
 <h1 align="center">Filipe Madeira</h1>
 
-<h2 align="center">Desenvolvedor Back-end Python</h2>
-
 <p align="center">
-  <strong>Python · Django · Flask · FastAPI · APIs REST · SQL · Autenticação OAuth2.0</strong>
+  <strong>Desenvolvedor Back-end Python · Em busca da primeira oportunidade júnior</strong>
 </p>
 
 <p align="center">
-  Desenvolvedor Back-end Python, formado em Análise e Desenvolvimento de Sistemas pela UNIFOR,
-  com foco no desenvolvimento de APIs REST, autenticação e integração com bancos de dados.
+  Python · FastAPI · SQL · Django em aprendizado
 </p>
 
-## 🚀 Sobre mim
+<p align="center">
+  <a href="https://www.linkedin.com/in/carlos-filipe-madeira-de-souza-16211922a">LinkedIn</a>
+  ·
+  <a href="mailto:cfilipemadeira@gmail.com">E-mail</a>
+</p>
 
-- 🐍 Foco em desenvolvimento **Back-end com Python**
-- ⚡ Desenvolvimento de **APIs REST com Django, Flask e FastAPI**
-- 🔐 Implementação de **autenticação de usuários, formulários e OAuth2.0**
-- 🗄️ Conhecimentos em **SQL, bancos de dados relacionais e persistência de dados**
-- 🧪 Interesse em **testes, qualidade de código e boas práticas de desenvolvimento**
-- 🎓 Formado em **Análise e Desenvolvimento de Sistemas — UNIFOR**
-- 📍 Fortaleza, CE — Brasil
+## Sobre mim
 
-## 🛠️ Stack Técnica
+Sou formado em **Análise e Desenvolvimento de Sistemas pela UNIFOR** e moro em **Fortaleza, CE**. Busco minha primeira oportunidade como **Desenvolvedor Back-end Python Júnior**, com foco em APIs REST e bancos de dados.
 
-### Back-end
+Meu portfólio reúne projetos pessoais e exercícios de formação nos quais pratico validação de dados, autenticação, persistência e testes automatizados. Também tenho projetos de análise de dados com Python, que complementam meu interesse em transformar dados em aplicações úteis.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![OAuth2](https://img.shields.io/badge/OAuth2.0-3423A6?style=for-the-badge&logo=auth0&logoColor=white)
+## Projetos em destaque
 
-### Banco de Dados
+### [Biblioteca de Música — API REST](https://github.com/FilipeMadeira13/biblioteca-de-musica)
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+API para gerenciar artistas, álbuns e gêneros musicais.
 
-### Ferramentas
+- CRUD de álbuns com validação da existência de artistas e gêneros.
+- Modelagem de relacionamentos um-para-muitos e muitos-para-muitos.
+- Login com JWT e autenticação em endpoints de usuários.
+- Organização em modelos, schemas, rotas e dependências.
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+**Tecnologias:** Python, FastAPI, SQLAlchemy e Pydantic.
 
----
+### [API Bancária](https://github.com/FilipeMadeira13/api-bancaria-fastapi)
 
-## 📊 Conhecimentos complementares em Dados & IA
+Projeto de estudo que simula cadastro de usuários, contas, depósitos, saques e consulta de extrato.
 
-Além do Back-end, tenho formação em análise de dados, estatística e machine learning, com experiência em Python para Data Science, Pandas, NumPy, Scikit-learn e visualização de dados (Plotly, Dash, Matplotlib).
+- Autenticação com JWT e operações vinculadas ao usuário autenticado.
+- Validação de valores positivos e de saldo suficiente para saques.
+- Persistência com SQLModel e sessões assíncronas.
+- Testes automatizados para fluxos da API, incluindo depósito, saque e saldo insuficiente.
 
----
+**Tecnologias:** Python, FastAPI, SQLModel, SQLite e pytest.
 
-## 📫 Contato
+### [Catálogo de Séries](https://github.com/FilipeMadeira13/catalogo-series)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-filipe-madeira-de-souza-16211922a)
+API para cadastrar, listar e consultar séries por título.
 
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cfilipemadeira@gmail.com)
+- Validação de entrada com Pydantic.
+- Normalização de títulos e tratamento de cadastros duplicados.
+- Consultas SQL parametrizadas e persistência em SQLite.
+- Separação entre rotas HTTP, modelos e repositório de dados.
+
+**Tecnologias:** Python, FastAPI, Pydantic e SQLite.
+
+### [Store API — estudo de TDD](https://github.com/FilipeMadeira13/store_api)
+
+Projeto educacional da DIO para praticar desenvolvimento orientado a testes em uma API de produtos.
+
+- Cadastro, consulta, atualização e exclusão de produtos.
+- Filtros por faixa de preço e tratamento de recursos não encontrados.
+- Testes de schemas, casos de uso e endpoints com pytest.
+- Acesso assíncrono ao MongoDB.
+
+**Tecnologias:** Python, FastAPI, MongoDB, Pydantic e pytest.
+
+## Conhecimentos aplicados
+
+| Área | Prática nos projetos |
+| --- | --- |
+| APIs REST | Rotas HTTP, CRUD, validação com Pydantic e tratamento de erros |
+| Persistência | SQL, SQLite, SQLAlchemy, SQLModel e relacionamentos entre entidades |
+| Autenticação | Login, tokens JWT e dependências para identificar o usuário autenticado |
+| Testes | pytest, testes de endpoints e estudo de TDD |
+| Desenvolvimento | Git, GitHub e organização do código por responsabilidade |
+
+## Aprendizado atual
+
+Estou aprofundando **Django e PostgreSQL** no projeto [Music Library](https://github.com/FilipeMadeira13/music-library), uma biblioteca pessoal de álbuns em desenvolvimento.
+
+A etapa atual inclui a estrutura inicial do Django, configuração do PostgreSQL, teste de isolamento do banco e workflow de integração contínua com Ruff e testes. As funcionalidades da biblioteca ainda estão em implementação futura, documentadas no planejamento do projeto.
+
+## Contato
+
+Estou disponível para conversar sobre oportunidades de **Back-end Python Júnior**.
+
+- **LinkedIn:** [Carlos Filipe Madeira de Souza](https://www.linkedin.com/in/carlos-filipe-madeira-de-souza-16211922a)
+- **E-mail:** [cfilipemadeira@gmail.com](mailto:cfilipemadeira@gmail.com)
