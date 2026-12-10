@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  Python · FastAPI · SQL · Django em aprendizado
+  Python · Django REST Framework · FastAPI · SQL
 </p>
 
 <p align="center">
@@ -18,69 +18,86 @@
 
 Sou formado em **Análise e Desenvolvimento de Sistemas pela UNIFOR** e moro em **Fortaleza, CE**. Busco minha primeira oportunidade como **Desenvolvedor Back-end Python Júnior**, com foco em APIs REST e bancos de dados.
 
-Meu portfólio reúne projetos pessoais e exercícios de formação nos quais pratico validação de dados, autenticação, persistência e testes automatizados. Também tenho projetos de análise de dados com Python, que complementam meu interesse em transformar dados em aplicações úteis.
+Meu portfólio reúne projetos pessoais nos quais pratico modelagem de dados, validação, autenticação, regras de negócio e testes automatizados, com Django e FastAPI. Também tenho projetos de análise de dados com Python, que complementam meu interesse em transformar dados em aplicações úteis.
 
 ## Projetos em destaque
 
-### [Biblioteca de Música — API REST](https://github.com/FilipeMadeira13/biblioteca-de-musica)
+### [Biblioteca de Música — API em Django REST Framework](https://github.com/FilipeMadeira13/music-library-drf)
 
-API para gerenciar artistas, álbuns e gêneros musicais.
+API para catalogar álbuns, dar notas e organizá-los por artista. Construída tarefa a tarefa a partir de requisitos, backlog com critérios de aceite e registros de decisões de arquitetura (ADRs).
 
-- CRUD de álbuns com validação da existência de artistas e gêneros.
-- Modelagem de relacionamentos um-para-muitos e muitos-para-muitos.
-- Login com JWT e autenticação em endpoints de usuários.
-- Organização em modelos, schemas, rotas e dependências.
+- CRUD de artistas e álbuns com autenticação por token.
+- Regras de negócio no serializer: unicidade sem diferenciar maiúsculas, ano de lançamento válido e nota de 0 a 10.
+- Data da avaliação preenchida automaticamente quando a nota muda.
+- Artista com álbuns protegido contra exclusão (resposta 409).
+- Filtros com django-filter, ordenação e paginação.
+- Mais de 90 testes automatizados.
 
-**Tecnologias:** Python, FastAPI, SQLAlchemy e Pydantic.
+**Tecnologias:** Python, Django, Django REST Framework, django-filter e SQLite.
 
-### [API Bancária](https://github.com/FilipeMadeira13/api-bancaria-fastapi)
+### [API Bancária Assíncrona](https://github.com/FilipeMadeira13/api-bancaria-fastapi)
 
-Projeto de estudo que simula cadastro de usuários, contas, depósitos, saques e consulta de extrato.
+API que simula cadastro de usuários, contas, depósitos, saques e consulta de extrato.
 
 - Autenticação com JWT e operações vinculadas ao usuário autenticado.
 - Validação de valores positivos e de saldo suficiente para saques.
-- Persistência com SQLModel e sessões assíncronas.
-- Testes automatizados para fluxos da API, incluindo depósito, saque e saldo insuficiente.
+- Persistência assíncrona com SQLModel e migrações com Alembic.
+- Testes automatizados para os fluxos da API, incluindo saldo insuficiente.
+- Execução com Docker Compose.
 
-**Tecnologias:** Python, FastAPI, SQLModel, SQLite e pytest.
+**Tecnologias:** Python, FastAPI, SQLModel, Alembic, pytest e Docker.
 
-### [Catálogo de Séries](https://github.com/FilipeMadeira13/catalogo-series)
+### [Sistema de Cardápio Digital](https://github.com/FilipeMadeira13/sistema-cardapio)
 
-API para cadastrar, listar e consultar séries por título.
+Aplicação web de pedidos para restaurantes, com catálogo, carrinho e checkout.
 
-- Validação de entrada com Pydantic.
-- Normalização de títulos e tratamento de cadastros duplicados.
-- Consultas SQL parametrizadas e persistência em SQLite.
-- Separação entre rotas HTTP, modelos e repositório de dados.
+- Catálogo por categoria, carrinho em sessão e fluxo de checkout.
+- Cadastro de clientes, login tradicional e login social com Google.
+- Pedidos com controle de status e transições validadas no modelo.
+- Constraints no banco e transações atômicas na criação de pedidos.
 
-**Tecnologias:** Python, FastAPI, Pydantic e SQLite.
+**Tecnologias:** Python, Django, django-allauth, SQLite, HTML e CSS.
 
-### [Store API — estudo de TDD](https://github.com/FilipeMadeira13/store_api)
+### [Escola API](https://github.com/FilipeMadeira13/escola-api)
 
-Projeto educacional da DIO para praticar desenvolvimento orientado a testes em uma API de produtos.
+API de gestão escolar para estudantes, cursos e matrículas.
 
-- Cadastro, consulta, atualização e exclusão de produtos.
-- Filtros por faixa de preço e tratamento de recursos não encontrados.
-- Testes de schemas, casos de uso e endpoints com pytest.
-- Acesso assíncrono ao MongoDB.
+- CRUD completo e consultas de matrículas por estudante e por curso.
+- Busca, ordenação, paginação, versionamento e limite de requisições.
+- Permissões por modelo e validação de CPF.
+- Documentação interativa com Swagger e ReDoc.
 
-**Tecnologias:** Python, FastAPI, MongoDB, Pydantic e pytest.
+**Tecnologias:** Python, Django, Django REST Framework e SQLite.
+
+### [Music Library — API em FastAPI](https://github.com/FilipeMadeira13/biblioteca-de-musica)
+
+API para gerenciar artistas, álbuns e gêneros musicais.
+
+- Relacionamentos um-para-muitos e muitos-para-muitos.
+- Login com JWT e endpoints de usuários protegidos.
+- Organização em modelos, schemas, rotas e dependências.
+
+**Tecnologias:** Python, FastAPI, SQLAlchemy 2.0, Pydantic e PostgreSQL.
+
+### Dados
+
+- [Music Dashboard](https://github.com/FilipeMadeira13/music-dashboard): painel em Streamlit que consome a API do Last.fm, [publicado online](https://music-dashboard-filipemadeira.streamlit.app/).
+- [Análise de churn](https://github.com/FilipeMadeira13/churn-analysis-project): análise de cancelamento de clientes com SQL, Python e SQLite.
 
 ## Conhecimentos aplicados
 
 | Área | Prática nos projetos |
 | --- | --- |
-| APIs REST | Rotas HTTP, CRUD, validação com Pydantic e tratamento de erros |
-| Persistência | SQL, SQLite, SQLAlchemy, SQLModel e relacionamentos entre entidades |
-| Autenticação | Login, tokens JWT e dependências para identificar o usuário autenticado |
-| Testes | pytest, testes de endpoints e estudo de TDD |
-| Desenvolvimento | Git, GitHub e organização do código por responsabilidade |
+| APIs REST | Django REST Framework, FastAPI, CRUD, filtros, paginação e tratamento de erros |
+| Validação | Serializers do DRF, Pydantic e regras de negócio nos modelos |
+| Persistência | SQL, SQLite, PostgreSQL, ORM do Django, SQLAlchemy e SQLModel |
+| Autenticação | Token do DRF, JWT, sessões e login social |
+| Testes | Testes do Django, APITestCase, pytest e estudo de TDD |
+| Desenvolvimento | Git, GitHub, pull requests, Docker e documentação de decisões |
 
 ## Aprendizado atual
 
-Estou aprofundando **Django e PostgreSQL** no projeto [Music Library](https://github.com/FilipeMadeira13/music-library), uma biblioteca pessoal de álbuns em desenvolvimento.
-
-A etapa atual inclui a estrutura inicial do Django, configuração do PostgreSQL, teste de isolamento do banco e workflow de integração contínua com Ruff e testes. As funcionalidades da biblioteca ainda estão em implementação futura, documentadas no planejamento do projeto.
+Estou aprofundando **Django REST Framework** na [Biblioteca de Música](https://github.com/FilipeMadeira13/music-library-drf). A próxima etapa adiciona o Django Admin, a API navegável e a documentação OpenAPI com Swagger.
 
 ## Contato
 
