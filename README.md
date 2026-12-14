@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  Python · Django REST Framework · FastAPI · SQL
+  Python · Django REST Framework · FastAPI · SQL · PostgreSQL · Docker
 </p>
 
 <p align="center">
@@ -31,7 +31,8 @@ API para catalogar álbuns, dar notas e organizá-los por artista. Construída t
 - Data da avaliação preenchida automaticamente quando a nota muda.
 - Artista com álbuns protegido contra exclusão (resposta 409).
 - Filtros com django-filter, ordenação e paginação.
-- Mais de 90 testes automatizados.
+- Django Admin com as mesmas validações da API (nota, ano e nome único).
+- Mais de 100 testes automatizados.
 
 **Tecnologias:** Python, Django, Django REST Framework, django-filter e SQLite.
 
@@ -97,7 +98,15 @@ API para gerenciar artistas, álbuns e gêneros musicais.
 
 ## Aprendizado atual
 
-Estou aprofundando **Django REST Framework** na [Biblioteca de Música](https://github.com/FilipeMadeira13/music-library-drf). A próxima etapa adiciona o Django Admin, a API navegável e a documentação OpenAPI com Swagger.
+Estou estudando **Docker** e **PostgreSQL** para levar a [Biblioteca de Música](https://github.com/FilipeMadeira13/music-library-drf) a um nível de produção. Próximas etapas:
+
+- [ ] API navegável e documentação OpenAPI com Swagger
+- [ ] Docker e Docker Compose
+- [ ] PostgreSQL no lugar do SQLite
+- [ ] Autenticação com JWT
+- [ ] Cobertura de testes acima de 80%
+- [ ] Integração contínua com GitHub Actions e ruff
+- [ ] Deploy em nuvem
 
 ## Contato
 
