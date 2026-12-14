@@ -82,7 +82,6 @@ API para gerenciar artistas, álbuns e gêneros musicais.
 
 ### Dados
 
-- [Music Dashboard](https://github.com/FilipeMadeira13/music-dashboard): painel em Streamlit que consome a API do Last.fm, [publicado online](https://music-dashboard-filipemadeira.streamlit.app/).
 - [Análise de churn](https://github.com/FilipeMadeira13/churn-analysis-project): análise de cancelamento de clientes com SQL, Python e SQLite.
 
 ## Conhecimentos aplicados
